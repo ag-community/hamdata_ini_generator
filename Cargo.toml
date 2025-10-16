@@ -1,0 +1,19 @@
+[package]
+name = "vtable-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpp_demangle = "0.5.0"
+goblin = "0.10.2"
+clap = "4.5.49"
+regex = "1.12.2"
+serde_json = "1.0.145"
+
+[lib]
+name = "vtable_analyzer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vtable"
+path = "src/main.rs"
